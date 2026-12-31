@@ -32,3 +32,7 @@ The desktop compositor still has to blend the crosshair over the game, which can
 - On monitors with fractional scaling, the compositor resizes the crosshair, so it may look soft.
 - If your compositor blurs or fades windows, exclude the window class `tuxcross-overlay`.
 - Tuxcross does not touch the game process, but some games and tournaments ban crosshair overlays. Check the rules.
+
+## License
+
+[Apache 2.0](LICENSE). `protocol/wlr-layer-shell-unstable-v1.xml` comes from wlr-protocols and keeps its own license, stated in the file.
