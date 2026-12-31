@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Tuxcross
+Comment=Crosshair overlay for games
+Exec=@BIN@
+Icon=io.github.tuxcross
+Categories=Game;Utility;
+Actions=toggle;
+
+[Desktop Action toggle]
+Name=Toggle crosshair
+Exec=@BIN@ toggle
